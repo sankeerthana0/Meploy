@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time ML Deployment Pipeline",
+  "description": "An interactive visualization and simulation of an end-to-end ML deployment pipeline featuring training, containerized deployment, drift detection, and auto-rollback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
